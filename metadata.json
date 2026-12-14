@@ -1,0 +1,6 @@
+{
+  "name": "RAG Studio",
+  "description": "Intelligent Knowledge Management & AI Assistant powered by a full-stack RAG pipeline with LangChain text splitting, vector storage, ChromaDB compatibility, and Groq/Gemini LLM integration.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
